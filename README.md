@@ -1,10 +1,10 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Muzamil
 ===============================================================================================================================
 
-Website Developer Designer And Programmer
+Senior Software Engineer 
 -----------------------------------------
 
-I am Learning Long responsive useful websites and Programmers do all this stuff
+Mobile Application Development to website stuff and Learning of machine 
 
 * 🌍  I'm based in Pakistan
 * ✉️  You can contact me at [infowpmuzamil@gmail.com](mailto:infowpmuzamil@gmail.com)
