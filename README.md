@@ -1,10 +1,8 @@
 Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Muzamil
 ===============================================================================================================================
 
-Senior Software Engineer 
+Senior Product Manager 
 -----------------------------------------
-
-Mobile Application Development to website stuff and Learning of machine 
 
 * 🌍  I'm based in Pakistan
 * ✉️  You can contact me at [infowpmuzamil@gmail.com](mailto:infowpmuzamil@gmail.com)
